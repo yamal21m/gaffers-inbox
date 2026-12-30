@@ -1,0 +1,17 @@
+{
+  "name": "감독실 인박스 — Gaffer's Inbox",
+  "short_name": "감독실 인박스",
+  "description": "FM의 인박스를 감독실로 옮긴 AI 대화형 축구 구단 시뮬레이션. 가상 리그 코리아 세컨드 디비전 · 한강 유나이티드.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1f18",
+  "theme_color": "#0f211a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
